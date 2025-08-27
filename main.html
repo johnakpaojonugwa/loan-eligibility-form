@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loan Checker</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="container_form">
+        <div class="header">
+            <h1>Loan Request Form</h1>
+        </div>
+        <div class="container">
+        <div class="form_checker">
+            <form class="form_action">
+                <label for="name">Full Name:</label>
+                <input type="text" id="fullName" class="inp" required>
+
+                <label for="name">Age:</label>
+                <input type="number" id="age" class="inp" required>
+
+                <label for="loan_checker">Loan Amount:</label>
+                <input type="number" id="loanAmount" class="inp">
+
+                <label for="account_balance">Account Balance:</label>
+                <input type="number" id="accountBal" class="inp">
+
+                <label for="credit_history">Credit History:</label>
+                <input type="date" id="creditHistory" class="inp">
+
+                <label for="deposit date">Last Deposit Date:</label>
+                <input type="date" id="lastDepositDate" class="inp">
+
+                <label for="last_loan_date">Last Loan Collection Date:</label>
+                <input type="date" id="lastLoanCollection" class="inp">
+
+                <label for="repayment_period">Loan Repayment Period:</label>
+                <input type="date" id="loanRepaymentPeriod" class="inp">
+
+                <label for="account_type">Account Type:</label>
+                <select name="" id="accountType" class="inp">
+                    <option value=""></option>
+                    <option value="current">Current</option>
+                    <option value="savings">Savings</option>
+                </select>
+                <button class="btn" type="button" id="btn">Check</button>
+            </form>
+            <div class="display" id="display"></div>
+        </div>
+        </div>
+  </div>
+</body>
+<script src="./main.js"></script>
+</html>

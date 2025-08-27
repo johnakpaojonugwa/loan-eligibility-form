@@ -1,0 +1,125 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.container_form {
+    min-height: 100vh;
+    background-color: lavender;
+}
+.container1 {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4)) , url(./images/images.jpeg);
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.header {
+    color: #5b0d7a;
+    text-align: center;
+    padding: 20px;
+    border-bottom: 1px solid #f1f1f1;
+    box-shadow: 2px 2px 10px rgba(206, 205, 205, 0.5);
+}
+.bg_content {
+    background-color: #dedede;
+    padding: 20px;
+    border-radius: 10px;
+}
+.bg_content h1 {
+    font-size: 45px;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+.bg_content p {
+    line-height: 1.7;
+    font-size: 14px;
+    color: #606060;
+    margin-bottom: 10px;
+}
+.account_link {
+    margin-top: 40px;
+}
+.account_link a {
+    text-decoration: none;
+    padding: 10px 20px;
+    margin-top: 20px;
+    font-size: 13px;
+    margin-right: 10px;
+    border-radius: 5px;
+}
+.link_register {
+    background-color: #5b0d7a;
+    color: white;
+}
+
+.form_checker {
+    width: 50%;
+    margin: 20px auto;
+    background-image: linear-gradient(rgba(87, 62, 176, 0.4));
+    padding: 50px 20px;
+    border-radius: 10px;
+    align-items: left;
+}
+.form_action label {
+    color: #5b0d7a;
+    font-size: 14px;
+    font-weight: 500;
+}
+.inp {
+    width: 100%;
+    margin: 10px 0;
+    padding: 15px 5px;
+    border: 1px solid #34394ce1;
+    border-radius: 5px;
+    outline: none;
+}
+.btn {
+    background: #8f46c0;
+    border: 1px solid #5b0d7a;
+    width: 150px;
+    font-size: 20px;
+    outline: none;
+    cursor: pointer;
+    color: #ffffff;
+    text-align: center;
+    border-radius: 5px;
+    padding: 10px 30px;
+    margin-top: 30px;
+}
+.btn:hover {
+    background: #5b0d7a;
+}
+.container23 {
+    width: 40%;
+    background-color: white;
+    margin: 0 auto;
+    padding: 20px;
+    box-shadow: 2px 2px 15px rgba(226, 226, 226, 0.5);
+}
+.list {
+    color: black;
+    font-size: 18px;
+    line-height: 1.7;
+    margin-top: 20px;
+    align-items: center;
+    text-align: left;
+    padding: 20px;
+}
+.list li {
+    margin: 10px 0;
+}
+.container23 p {
+    font-size: 20px;
+    margin: 10px 0;
+    font-weight: 500;
+    text-align: center;
+}
+body {
+    background-color: lavender;
+}
+
+
